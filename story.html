@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story &amp; Philosophy — The Salon, Rajouri Garden</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+</head>
+<body class="is-loading">
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo"><span class="brand-wordmark">THE SALON</span><span class="brand-sub">RAJOURI GARDEN</span></a>
+      <nav class="desktop-nav">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="./story.html" class="nav-link is-active">Our Story</a>
+        <a href="./services.html" class="nav-link">Menu</a>
+        <a href="./gallery.html" class="nav-link">Gallery</a>
+        <a href="./contact.html" class="nav-link">Visit &amp; Hours</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>Book Chair</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-nav-inner">
+        <a href="../index.html" class="mobile-nav-link">Home</a>
+        <a href="./story.html" class="mobile-nav-link">Our Story</a>
+        <a href="./services.html" class="mobile-nav-link">Menu Highlights</a>
+        <a href="./gallery.html" class="mobile-nav-link">Lookbook Gallery</a>
+        <a href="./contact.html" class="mobile-nav-link">Hours &amp; Location</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <span class="eyebrow">OUR STORY • RAJOURI GARDEN, NEW DELHI</span>
+        <h1 class="section-title">A Calm, Inclusive Space Built Around Hair Integrity</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-media" data-reveal>
+          <div class="arch-image-wrap">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=950&q=85" alt="Hair stylist consultation at The Salon" />
+          </div>
+        </div>
+        <div class="story-content" data-reveal>
+          <span class="eyebrow">WHY WE EXIST</span>
+          <h2 class="section-title">Personalised consultations before a single snip.</h2>
+          <p class="body-text">
+            At <strong>The Salon</strong> on Rajouri Garden Marg, we set out to replace the noise and rush of conventional high-street parlours with a warm, grounded studio atmosphere. Guided by senior stylist Akash and a dedicated team of unisex hairdressers and colour specialists, every guest receives unhurried attention.
+          </p>
+          <p class="body-text">
+            With over 3,200 Google reviews and a 4.8-star rating from West Delhi regulars and travellers alike, our studio welcomes everyone—offering gender-neutral facilities, wheelchair access, complimentary parking, and honest recommendations tailored to your hair’s natural movement.
+          </p>
+          <div class="pillars-grid">
+            <div class="pillar-item"><span class="pillar-num">3,200+</span><h3>Google Reviews</h3><p>Rated 4.8 ★ for attentive consultations, natural-looking balayage, and warm hospitality.</p></div>
+            <div class="pillar-item"><span class="pillar-num">100%</span><h3>Unisex &amp; Welcoming</h3><p>Inclusive styling chairs, kid-friendly comfort, and tailored care for every texture.</p></div>
+          </div>
+          <button type="button" class="btn btn-primary" style="margin-top:2rem" data-open-booking>Book With Our Team</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> The Salon • J-12/31, Rajouri Garden Marg, Block F, New Delhi</p>
+      <p><a href="tel:+919911159595">+91 99111 59595</a></p>
+    </div>
+  </footer>
+
+  <div class="booking-backdrop" id="bookingBackdrop"></div>
+  <aside class="booking-drawer" id="bookingDrawer"><div class="drawer-header"><div><span class="eyebrow">RESERVE YOUR CHAIR</span><h2>Book at The Salon</h2></div><button type="button" class="drawer-close" id="closeBookingDrawer">✕</button></div><form class="booking-form" id="bookingForm"><div class="form-group"><label for="clientName">Full Name *</label><input type="text" id="clientName" required /></div><div class="form-group"><label for="clientPhone">Phone *</label><input type="tel" id="clientPhone" required /></div><div class="form-group"><label for="serviceSelect">Service *</label><select id="serviceSelect"><option>Creative Haircut &amp; Blowout</option><option>Dimensional Balayage</option></select></div><div class="form-row-2"><div class="form-group"><label for="bookingDate">Date *</label><input type="date" id="bookingDate" required /></div><div class="form-group"><label for="bookingTime">Time *</label><select id="bookingTime"><option>11:00 AM</option><option>04:00 PM</option></select></div></div><input type="hidden" id="stylistNotes" value="" /><button type="submit" class="btn btn-primary btn-full">Confirm via WhatsApp</button><div class="booking-confirmation" id="bookingConfirmation" hidden></div></form></aside>
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Salon — Unisex Hair Dresser &amp; Hair Stylist in Rajouri Garden, New Delhi</title>
+  <meta name="description" content="The Salon at J-12/31, Rajouri Garden Marg, Block F, New Delhi. Warm, calm unisex hair studio specialising in bespoke cuts, balayage, hair colour, keratin &amp; scalp rituals." />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+</head>
+<body class="is-loading">
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-logo" aria-label="The Salon Rajouri Garden Home">
+        <span class="brand-wordmark">THE SALON</span>
+        <span class="brand-sub">RAJOURI GARDEN</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link is-active">Home</a>
+        <a href="./pages/story.html" class="nav-link">Our Story</a>
+        <a href="./pages/services.html" class="nav-link">Menu</a>
+        <a href="./pages/gallery.html" class="nav-link">Gallery</a>
+        <a href="./pages/contact.html" class="nav-link">Visit &amp; Hours</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/thesalonrajourigarden/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Instagram @thesalonrajourigarden">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1"></circle>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>Book Chair</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="./index.html" class="mobile-nav-link">Home</a>
+        <a href="./pages/story.html" class="mobile-nav-link">Our Story</a>
+        <a href="./pages/services.html" class="mobile-nav-link">Menu Highlights</a>
+        <a href="./pages/gallery.html" class="mobile-nav-link">Lookbook Gallery</a>
+        <a href="./pages/contact.html" class="mobile-nav-link">Hours &amp; Location</a>
+        <div class="mobile-nav-meta">
+          <p>J-12/31, Rajouri Garden Marg, Block F, New Delhi</p>
+          <p>Open Daily: 10:00 AM – 9:00 PM</p>
+          <button type="button" class="btn btn-primary" data-open-booking>Book an Appointment</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-row hero-animate" style="--delay: 0.08s">
+            <span class="eyebrow">UNISEX HAIR STUDIO • NEW DELHI</span>
+            <span class="status-pill" id="liveSalonStatus">
+              <span class="status-dot"></span>
+              <span class="status-text">10:00 AM – 9:00 PM</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title hero-animate" style="--delay: 0.18s">
+            Thoughtful cuts, <em>lived-in</em> colour &amp; calm ritual.
+          </h1>
+
+          <p class="hero-lead hero-animate" style="--delay: 0.28s">
+            Tucked along Rajouri Garden Marg, <strong>The Salon</strong> is an unhurried unisex hair sanctuary where precision hairdressing meets warm, restorative care for every texture and style.
+          </p>
+
+          <div class="hero-cta-group hero-animate" style="--delay: 0.38s">
+            <button type="button" class="btn btn-primary" data-open-booking>Book Your Chair</button>
+            <a href="#menu-highlights" class="btn btn-outline">Explore Hair Menu</a>
+          </div>
+
+          <div class="hero-metrics hero-animate" style="--delay: 0.48s">
+            <div class="metric-item">
+              <span class="metric-value">4.8 ★</span>
+              <span class="metric-label">3,200+ Google Reviews</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">J-12/31</span>
+              <span class="metric-label">Rajouri Garden Marg</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value">75K+</span>
+              <span class="metric-label">@thesalonrajourigarden</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visuals">
+          <figure class="hero-frame-primary hero-animate" style="--delay: 0.22s" data-parallax="18">
+            <img
+              src="https://cdn.dasalon.com/scraper/in/venues/1754478247372-6522.webp"
+              data-fallback="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=85"
+              alt="The Salon interior and hair styling sanctuary at J-12/31 Rajouri Garden Marg"
+              loading="eager"
+            />
+            <figcaption class="frame-tag">J-12/31 • Block F, Rajouri Garden</figcaption>
+          </figure>
+
+          <figure class="hero-frame-secondary hero-animate" style="--delay: 0.36s" data-parallax="-14">
+            <img
+              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=85"
+              alt="Dimensional soft balayage and textured hair styling at The Salon"
+              loading="eager"
+            />
+            <figcaption class="frame-caption">Bespoke Balayage &amp; Precision Cuts</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>UNISEX HAIRDRESSING</span>
+        <span class="sep">✦</span>
+        <span>DIMENSIONAL BALAYAGE</span>
+        <span class="sep">✦</span>
+        <span>TAILORED SCISSOR CUTS</span>
+        <span class="sep">✦</span>
+        <span>BOTOX &amp; KERATIN RITUALS</span>
+        <span class="sep">✦</span>
+        <span>RAJOURI GARDEN MARG</span>
+        <span class="sep">✦</span>
+        <span>SCALP THERAPY &amp; BLOWOUTS</span>
+        <span class="sep">✦</span>
+        <span>UNISEX HAIRDRESSING</span>
+        <span class="sep">✦</span>
+        <span>DIMENSIONAL BALAYAGE</span>
+        <span class="sep">✦</span>
+        <span>TAILORED SCISSOR CUTS</span>
+        <span class="sep">✦</span>
+        <span>BOTOX &amp; KERATIN RITUALS</span>
+        <span class="sep">✦</span>
+        <span>RAJOURI GARDEN MARG</span>
+        <span class="sep">✦</span>
+        <span>SCALP THERAPY &amp; BLOWOUTS</span>
+        <span class="sep">✦</span>
+      </div>
+    </div>
+
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media" data-reveal>
+          <div class="arch-image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=950&q=85"
+              alt="Calm hair consultation and styling craftsmanship at The Salon Rajouri Garden"
+              loading="lazy"
+            />
+          </div>
+          <div class="story-quote-card">
+            <p>“Great hair shouldn’t feel rushed or over-processed—it should grow out gracefully and feel unmistakably yours.”</p>
+            <span>— Creative Direction, The Salon</span>
+          </div>
+        </div>
+
+        <div class="story-content" data-reveal>
+          <span class="eyebrow">OUR STORY • THE PHILOSOPHY</span>
+          <h2 class="section-title">Where technical precision meets an unhurried, earthy calm.</h2>
+          <p class="body-text">
+            Located on Rajouri Garden Marg in Block F, <strong>The Salon</strong> was built around a simple belief: a visit to your hairdresser should restore both your hair’s integrity and your sense of ease.
+          </p>
+          <p class="body-text">
+            Led by senior stylist <strong>Akash</strong> and our close-knit team of colourists and barbers, every appointment begins with an honest, face-shape and texture consultation. Whether you walk in for a sharp unisex crop, seamless ammonia-free global colour, or a restorative hair Botox ritual, we prioritise long-term strand health over quick fixes.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-item">
+              <span class="pillar-num">01</span>
+              <h3>Unisex Craftsmanship</h3>
+              <p>Tailored scissor work, modern fades, textured layers, and effortless blowouts for every gender and hair type.</p>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">02</span>
+              <h3>Bond-First Colour</h3>
+              <p>Hand-painted balayage, subtle glosses, and rich global tones formulated to protect cuticle shine.</p>
+            </div>
+          </div>
+
+          <a href="./pages/story.html" class="text-arrow-link">
+            Read Our Full Story
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu-highlights">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">CURATED HAIR MENU</span>
+            <h2 class="section-title">Signature Hairdressing &amp; Rituals</h2>
+          </div>
+          <p class="section-subcopy">
+            All haircuts and colour services include a relaxing botanical cleanse, conditioning mask, and signature pressure-point head massage.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Hair Service Categories" data-reveal>
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-tab="cuts">Cuts &amp; Styling</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="colour">Colour &amp; Balayage</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="rituals">Hair Rituals &amp; Texture</button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="grooming">Grooming &amp; Finish</button>
+        </div>
+
+        <div class="menu-panels" data-reveal>
+          <div class="menu-panel is-active" id="tab-cuts" role="tabpanel">
+            <div class="menu-list-grid">
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Creative Director Haircut &amp; Blowout</h3>
+                  <span class="menu-price">₹1,200</span>
+                </div>
+                <p>Bespoke consultation, precision dry/wet cut, aromatherapy wash, and signature bouncy or sleek finish.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Senior Stylist Cut (Women / Long Hair)</h3>
+                  <span class="menu-price">₹900</span>
+                </div>
+                <p>Face-framing layers, butterfly cuts, or clean trims tailored to natural fall and daily styling ease.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Unisex Precision Crop &amp; Fade</h3>
+                  <span class="menu-price">₹600</span>
+                </div>
+                <p>Scissor-over-comb tapering, clean neckline detailing, invigorating scalp cleanse, and matte styling.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Editorial Blowdry &amp; Soft Waves</h3>
+                  <span class="menu-price">₹750</span>
+                </div>
+                <p>Voluminous brush blowout or effortless tong movement finished with humidity-shield serum.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Fringe / Curtain Bangs Restyle</h3>
+                  <span class="menu-price">₹350</span>
+                </div>
+                <p>Soft cheekbone-grazing curtain bangs or wispy fringe tailored to frame your features.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Occasion Updo &amp; Red-Carpet Styling</h3>
+                  <span class="menu-price">₹1,800+</span>
+                </div>
+                <p>Sculpted chignons, textured braids, or Hollywood waves for festive evenings and celebrations.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="tab-colour" role="tabpanel" hidden>
+            <div class="menu-list-grid">
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Hand-Painted Dimensional Balayage</h3>
+                  <span class="menu-price">₹4,500+</span>
+                </div>
+                <p>Custom freehand placement with seamless root melt, bond builder protection, and custom gloss toner.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Ammonia-Free Global Hair Colour</h3>
+                  <span class="menu-price">₹2,800+</span>
+                </div>
+                <p>Rich, multi-reflect single-process colour with luminous shine and gentle scalp comfort.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Babylights &amp; Face-Framing Money Piece</h3>
+                  <span class="menu-price">₹3,800+</span>
+                </div>
+                <p>Ultra-fine ribbons of brightness woven softly around the hairline and crown for sun-lit dimension.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Root Touch-Up &amp; Gloss Refresh</h3>
+                  <span class="menu-price">₹1,600+</span>
+                </div>
+                <p>Seamless grey blending paired with an acidic demi-permanent gloss to revive mid-length tone.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="tab-rituals" role="tabpanel" hidden>
+            <div class="menu-list-grid">
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Restorative Hair Botox Therapy</h3>
+                  <span class="menu-price">₹4,200+</span>
+                </div>
+                <p>Deep amino-acid and collagen infusion that eliminates frizz, restores elasticity, and adds mirror shine.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Keratin Silk Infusion</h3>
+                  <span class="menu-price">₹3,800+</span>
+                </div>
+                <p>Formaldehyde-free smoothing ritual for manageable, silky hair that holds its natural body.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Olaplex / Bond-Repair Intensive Spa</h3>
+                  <span class="menu-price">₹2,200</span>
+                </div>
+                <p>Molecular disulfide-bond reconstruction with warm steam towel wrap and 20-minute acupressure massage.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Calming Scalp Detox &amp; Hydration Ritual</h3>
+                  <span class="menu-price">₹1,800</span>
+                </div>
+                <p>Gentle exfoliating botanical scrub, rosemary-cedar oil massage, and cooling hydration mask.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-panel" id="tab-grooming" role="tabpanel" hidden>
+            <div class="menu-list-grid">
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Beard Sculpting &amp; Hot-Towel Ritual</h3>
+                  <span class="menu-price">₹450</span>
+                </div>
+                <p>Precision razor line-up, eucalyptus steam compress, and nourishing cedarwood beard oil finish.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Cut + Beard Sculpt + Express Scalp Spa</h3>
+                  <span class="menu-price">₹1,350</span>
+                </div>
+                <p>Complete unisex grooming reset combining tailored haircutting, facial hair detailing, and scalp care.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Botanical Spa Pedicure &amp; Foot Reflexology</h3>
+                  <span class="menu-price">₹950</span>
+                </div>
+                <p>Warm herbal soak, gentle exfoliation, cuticle care, and unhurried lower-leg massage.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item-top">
+                  <h3>Signature Manicure &amp; Nail Buff</h3>
+                  <span class="menu-price">₹650</span>
+                </div>
+                <p>Clean nail shaping, hydrating shea butter massage, and high-gloss buff or neutral polish.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-footer-bar" data-reveal>
+          <div class="perk-badge">
+            <span class="perk-tag">WEEKDAY CALM HOURS</span>
+            <p>Enjoy <strong>15% off</strong> hair rituals &amp; colour services Monday–Thursday, 10:00 AM – 2:00 PM.</p>
+          </div>
+          <div class="menu-footer-actions">
+            <a href="./pages/services.html" class="btn btn-outline">View Full Menu</a>
+            <button type="button" class="btn btn-primary" data-open-booking>Reserve Service</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header-split" data-reveal>
+          <div>
+            <span class="eyebrow">LOOKBOOK &amp; SPACE • @THESALONRAJOURIGARDEN</span>
+            <h2 class="section-title">Inside The Chair &amp; Studio</h2>
+          </div>
+          <a href="https://www.instagram.com/thesalonrajourigarden/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Follow @thesalonrajourigarden
+          </a>
+        </div>
+
+        <div class="gallery-bento" data-reveal>
+          <figure class="gallery-card gallery-card--tall" data-lightbox-src="https://cdn.dasalon.com/scraper/in/venues/1754478247372-6522.webp" data-lightbox-caption="The Salon Interior — J-12/31, Rajouri Garden Marg, Block F">
+            <img
+              src="https://cdn.dasalon.com/scraper/in/venues/1754478247372-6522.webp"
+              data-fallback="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=85"
+              alt="The Salon Rajouri Garden studio interior"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>THE SPACE</span>
+              <strong>Rajouri Garden Marg Flagship</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Soft Caramel &amp; Espresso Dimensional Balayage">
+            <img
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=85"
+              alt="Caramel balayage hair transformation"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>COLOUR</span>
+              <strong>Warm Espresso Balayage</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Precision Unisex Scissor Crop &amp; Texture">
+            <img
+              src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=85"
+              alt="Unisex precision haircut and textured styling"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>HAIRCRAFT</span>
+              <strong>Textured Unisex Crop</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Glass-Shine Hair Botox &amp; Signature Blowout">
+            <img
+              src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85"
+              alt="Healthy glossy hair after Botox treatment"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>RITUAL</span>
+              <strong>Silk Botox &amp; Gloss</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" data-lightbox-src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Botanical Wash Lounge &amp; Aromatherapy Head Massage">
+            <img
+              src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&q=85"
+              alt="Calm hair wash and spa area"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>SANCTUARY</span>
+              <strong>Botanical Wash &amp; Scalp Care</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="center-cta" data-reveal>
+          <a href="./pages/gallery.html" class="text-arrow-link">
+            Explore Complete Lookbook &amp; Reels Archive
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews-section">
+      <div class="container">
+        <div class="reviews-header" data-reveal>
+          <span class="eyebrow">CLIENT VOICES • 4.8 ★ ON GOOGLE (3,200+ REVIEWS)</span>
+          <h2 class="section-title">Words From Our Chair</h2>
+        </div>
+
+        <div class="reviews-grid" data-reveal>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“The salon is a must-visit if you are looking for something highly professional and unique. I opted for a balayage hair colour which is the best experience I have had so far.”</p>
+            <footer>
+              <strong>Google Verified Guest</strong>
+              <span>Balayage &amp; Gloss</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“Akash personally takes care of every client, which is commendable, and the entire staff is warm and hardworking. He guides you on what truly suits you and delivers exactly what you envisioned.”</p>
+            <footer>
+              <strong>Verified Client</strong>
+              <span>Consultation &amp; Colour</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>“Got my haircut done by Yogesh—he understood the assignment and gave me the exact makeover I wanted. Polite, attentive, and unhurried from wash to finish.”</p>
+            <footer>
+              <strong>Verified Guest</strong>
+              <span>Precision Makeover Cut</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-details" data-reveal>
+          <span class="eyebrow">VISIT US IN WEST DELHI</span>
+          <h2 class="section-title">Hours, Address &amp; Direct Reach</h2>
+          <p class="body-text">
+            Conveniently situated on Rajouri Garden Marg in Block F, with complimentary on-site and street parking, wheelchair accessibility, and walk-in availability.
+          </p>
+
+          <div class="info-cards-stack">
+            <div class="info-row">
+              <span class="info-label">ADDRESS</span>
+              <p>J-12/31, Rajouri Garden Marg, Block F, Rajouri Garden, New Delhi, Delhi 110027</p>
+            </div>
+
+            <div class="info-row">
+              <span class="info-label">OPENING HOURS</span>
+              <div class="hours-table">
+                <div class="hours-line">
+                  <span>Monday – Saturday</span>
+                  <strong>10:00 AM – 9:00 PM</strong>
+                </div>
+                <div class="hours-line">
+                  <span>Sunday</span>
+                  <strong>10:00 AM – 9:00 PM</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-label">DIRECT CONTACT</span>
+              <p>
+                <a href="tel:+919911159595">+91 99111 59595</a> &nbsp;•&nbsp;
+                <a href="https://www.instagram.com/thesalonrajourigarden/" target="_blank" rel="noopener noreferrer">@thesalonrajourigarden</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="visit-cta-row">
+            <button type="button" class="btn btn-primary" data-open-booking>Book Appointment</button>
+            <a href="https://www.google.com/maps/place/The+Salon,+J+12,31,+RAJOURI+GARDEN+MARG,BLOCK+F,+RAJOURI+GARDEN,+NEW+DELHI,+NEW,+Delhi,+110027/@28.6409141,77.1210201,17z" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open in Google Maps</a>
+          </div>
+        </div>
+
+        <div class="visit-map-wrap" data-reveal>
+          <div class="map-frame">
+            <iframe
+              title="The Salon Rajouri Garden Location Map"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=77.1155%2C28.6375%2C77.1265%2C28.6445&amp;layer=mapnik&amp;marker=28.6409141%2C77.1210201"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="map-caption-bar">
+            <span>28.6409° N, 77.1210° E • Rajouri Garden Marg, Block F</span>
+            <span>Free Parking • Walk-Ins Welcome</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta-banner" data-reveal>
+        <div>
+          <span class="eyebrow eyebrow--light">READY FOR YOUR NEXT CHAPTER?</span>
+          <h2 class="footer-headline">Step into a calmer kind of hair studio.</h2>
+        </div>
+        <button type="button" class="btn btn-light" data-open-booking>Reserve Your Chair</button>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a href="./index.html" class="brand-logo brand-logo--light">
+            <span class="brand-wordmark">THE SALON</span>
+            <span class="brand-sub">RAJOURI GARDEN</span>
+          </a>
+          <p>Unisex hairdressers &amp; colourists crafting effortless cuts, dimensional balayage, and restorative scalp rituals in New Delhi.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Join our journal for seasonal hair care" required />
+            <button type="submit">Join</button>
+          </form>
+          <p class="form-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./pages/story.html">Our Story</a></li>
+            <li><a href="./pages/services.html">Hair Menu</a></li>
+            <li><a href="./pages/gallery.html">Lookbook Gallery</a></li>
+            <li><a href="./pages/contact.html">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio Hours</h4>
+          <ul>
+            <li>Mon – Sun: 10:00 AM – 9:00 PM</li>
+            <li>Weekday Calm Hours: 10 AM – 2 PM</li>
+            <li>Walk-ins &amp; Appointments</li>
+            <li>Complimentary Parking Available</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Rajouri Garden</h4>
+          <ul>
+            <li>J-12/31, Rajouri Garden Marg, Block F, New Delhi 110027</li>
+            <li><a href="tel:+919911159595">+91 99111 59595</a></li>
+            <li><a href="https://www.instagram.com/thesalonrajourigarden/" target="_blank" rel="noopener noreferrer">Instagram: @thesalonrajourigarden</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> The Salon, Rajouri Garden. All rights reserved.</p>
+        <p>J-12/31, Block F, Rajouri Garden Marg, New Delhi</p>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/919911159595?text=Hi%20The%20Salon%20Rajouri%20Garden%2C%20I%20would%20like%20to%20book%20a%20hair%20appointment."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat on WhatsApp with The Salon"
+  >
+    <span>WhatsApp Us</span>
+  </a>
+
+  <div class="booking-backdrop" id="bookingBackdrop" aria-hidden="true"></div>
+  <aside class="booking-drawer" id="bookingDrawer" aria-hidden="true" aria-labelledby="bookingDrawerTitle">
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow">RESERVE YOUR CHAIR</span>
+        <h2 id="bookingDrawerTitle">Book at The Salon</h2>
+      </div>
+      <button type="button" class="drawer-close" id="closeBookingDrawer" aria-label="Close booking drawer">✕</button>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+      <div class="form-group">
+        <label for="clientName">Full Name *</label>
+        <input type="text" id="clientName" name="clientName" placeholder="e.g., Aarav Sharma" required />
+      </div>
+
+      <div class="form-group">
+        <label for="clientPhone">Phone / WhatsApp Number *</label>
+        <input type="tel" id="clientPhone" name="clientPhone" placeholder="+91 98XXX XXXXX" required />
+      </div>
+
+      <div class="form-group">
+        <label for="serviceSelect">Service Category *</label>
+        <select id="serviceSelect" name="serviceSelect" required>
+          <option value="Creative Haircut & Blowout">Creative Haircut &amp; Blowout</option>
+          <option value="Unisex Precision Crop & Fade">Unisex Precision Crop &amp; Fade</option>
+          <option value="Dimensional Balayage / Highlights">Dimensional Balayage / Highlights</option>
+          <option value="Ammonia-Free Global Hair Colour">Ammonia-Free Global Hair Colour</option>
+          <option value="Hair Botox / Keratin Ritual">Hair Botox / Keratin Ritual</option>
+          <option value="Scalp Detox & Bond Spa">Scalp Detox &amp; Bond Spa</option>
+          <option value="Beard Sculpt & Grooming">Beard Sculpt &amp; Grooming</option>
+        </select>
+      </div>
+
+      <div class="form-row-2">
+        <div class="form-group">
+          <label for="bookingDate">Preferred Date *</label>
+          <input type="date" id="bookingDate" name="bookingDate" required />
+        </div>
+        <div class="form-group">
+          <label for="bookingTime">Preferred Time *</label>
+          <select id="bookingTime" name="bookingTime" required>
+            <option value="10:30 AM">10:30 AM</option>
+            <option value="12:00 PM">12:00 PM</option>
+            <option value="02:00 PM">02:00 PM</option>
+            <option value="04:00 PM">04:00 PM</option>
+            <option value="06:00 PM">06:00 PM</option>
+            <option value="07:30 PM">07:30 PM</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="stylistNotes">Hair Notes or Stylist Preference</label>
+        <textarea id="stylistNotes" name="stylistNotes" rows="3" placeholder="Tell us about your hair texture, inspiration, or preferred stylist..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-full">Confirm &amp; Send via WhatsApp</button>
+      <p class="drawer-note">Or call our front desk directly at <a href="tel:+919911159595">+91 99111 59595</a>. Open daily 10:00 AM – 9:00 PM.</p>
+      <div class="booking-confirmation" id="bookingConfirmation" hidden></div>
+    </form>
+  </aside>
+
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImage" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

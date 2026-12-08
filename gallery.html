@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookbook &amp; Studio Gallery — The Salon, Rajouri Garden</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+</head>
+<body class="is-loading">
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-logo"><span class="brand-wordmark">THE SALON</span><span class="brand-sub">RAJOURI GARDEN</span></a>
+      <nav class="desktop-nav">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="./story.html" class="nav-link">Our Story</a>
+        <a href="./services.html" class="nav-link">Menu</a>
+        <a href="./gallery.html" class="nav-link is-active">Gallery</a>
+        <a href="./contact.html" class="nav-link">Visit &amp; Hours</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking>Book Chair</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-nav-inner">
+        <a href="../index.html" class="mobile-nav-link">Home</a>
+        <a href="./story.html" class="mobile-nav-link">Our Story</a>
+        <a href="./services.html" class="mobile-nav-link">Menu Highlights</a>
+        <a href="./gallery.html" class="mobile-nav-link">Lookbook Gallery</a>
+        <a href="./contact.html" class="mobile-nav-link">Hours &amp; Location</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <span class="eyebrow">VISUAL JOURNAL • @THESALONRAJOURIGARDEN</span>
+        <h1 class="section-title">Cuts, Colour &amp; Our Rajouri Garden Studio</h1>
+        <div class="menu-tabs" style="border-bottom:0;padding-bottom:0;margin-top:1.75rem">
+          <button type="button" class="menu-tab is-active" data-gallery-filter="all">All Frames</button>
+          <button type="button" class="menu-tab" data-gallery-filter="space">The Studio</button>
+          <button type="button" class="menu-tab" data-gallery-filter="colour">Balayage &amp; Colour</button>
+          <button type="button" class="menu-tab" data-gallery-filter="cuts">Unisex Cuts</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery-bento">
+          <figure class="gallery-card gallery-card--tall" data-gallery-category="space" data-lightbox-src="https://cdn.dasalon.com/scraper/in/venues/1754478247372-6522.webp" data-lightbox-caption="The Salon Flagship Interior — Rajouri Garden Marg">
+            <img src="https://cdn.dasalon.com/scraper/in/venues/1754478247372-6522.webp" data-fallback="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=85" alt="The Salon Rajouri Garden Interior" />
+            <figcaption><span>THE SPACE</span><strong>J-12/31 Rajouri Garden Marg</strong></figcaption>
+          </figure>
+          <figure class="gallery-card" data-gallery-category="colour" data-lightbox-src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Warm Honey &amp; Espresso Balayage">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=85" alt="Balayage Colour" />
+            <figcaption><span>COLOUR</span><strong>Honey Espresso Melt</strong></figcaption>
+          </figure>
+          <figure class="gallery-card" data-gallery-category="cuts" data-lightbox-src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Precision Unisex Crop &amp; Texture">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=85" alt="Unisex Haircut" />
+            <figcaption><span>CUTS</span><strong>Sculpted Unisex Taper</strong></figcaption>
+          </figure>
+          <figure class="gallery-card" data-gallery-category="colour" data-lightbox-src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Botox Silk Gloss &amp; Blowout">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85" alt="Hair Botox Gloss" />
+            <figcaption><span>RITUAL</span><strong>Silk Botox Gloss</strong></figcaption>
+          </figure>
+          <figure class="gallery-card" data-gallery-category="space" data-lightbox-src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=1000&q=85" data-lightbox-caption="Botanical Wash &amp; Scalp Therapy Lounge">
+            <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&q=85" alt="Wash Lounge" />
+            <figcaption><span>SANCTUARY</span><strong>Botanical Wash Suite</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> The Salon, Rajouri Garden</p>
+      <p><a href="https://www.instagram.com/thesalonrajourigarden/" target="_blank" rel="noopener noreferrer">Follow @thesalonrajourigarden on Instagram →</a></p>
+    </div>
+  </footer>
+
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true"><button type="button" class="lightbox-close" id="lightboxClose">✕</button><figure class="lightbox-figure"><img id="lightboxImage" src="" alt="" /><figcaption id="lightboxCaption"></figcaption></figure></div>
+  <div class="booking-backdrop" id="bookingBackdrop"></div>
+  <aside class="booking-drawer" id="bookingDrawer"><div class="drawer-header"><div><span class="eyebrow">RESERVE YOUR CHAIR</span><h2>Book at The Salon</h2></div><button type="button" class="drawer-close" id="closeBookingDrawer">✕</button></div><form class="booking-form" id="bookingForm"><div class="form-group"><label for="clientName">Full Name *</label><input type="text" id="clientName" required /></div><div class="form-group"><label for="clientPhone">Phone *</label><input type="tel" id="clientPhone" required /></div><div class="form-group"><label for="serviceSelect">Service *</label><select id="serviceSelect"><option>Creative Haircut &amp; Blowout</option><option>Dimensional Balayage</option></select></div><div class="form-row-2"><div class="form-group"><label for="bookingDate">Date *</label><input type="date" id="bookingDate" required /></div><div class="form-group"><label for="bookingTime">Time *</label><select id="bookingTime"><option>11:00 AM</option><option>04:00 PM</option></select></div></div><input type="hidden" id="stylistNotes" value="" /><button type="submit" class="btn btn-primary btn-full">Confirm via WhatsApp</button><div class="booking-confirmation" id="bookingConfirmation" hidden></div></form></aside>
+  <script src="../js/app.js"></script>
+</body>
+</html>
